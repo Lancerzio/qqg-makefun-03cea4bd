@@ -7,9 +7,10 @@ PITCH = (
     "Core loop: Grab a parcel, slap your plank across a canal, and cross. "
     "Pull it up to reach the yellow mailbox, or leave it down to sprint back "
     "for a second parcel before the tide cuts off the depot.\n"
-    "Why replay: New mailbox clusters, parcel loads, and tide timings turn "
-    "yesterday's shortcut into today's dead end. Retry the same shift to beat "
-    "your delivery count with fewer plank moves."
+    "Why replay: Each tide chart closes the same crossings in a different order. "
+    "If the depot floods first, stash parcels on the far bank; if the mailbox "
+    "floods first, carry its parcel straight there. "
+    "Replay a chart to match your best delivery count with fewer plank moves."
 )
 
 
